@@ -10,3 +10,10 @@ const techcoolPeople = [
 ];
 
 // เริ่มเขียนโค้ดตรงนี้
+const allPeople = [...techupPeople, ...techcoolPeople];
+
+const youngPeople = allPeople.filter(function(person) {
+  return person.age < 20;
+});
+
+console.log(youngPeople);
